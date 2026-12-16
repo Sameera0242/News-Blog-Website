@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily News Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1 class="head">Daily News Blog</h1>
+        <p>Your Daily Source of Information</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#news">Latest News</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Search -->
+    <section class="search">
+        <input type="text" id="searchInput"
+        placeholder="Search news...">
+        <button onclick="searchNews()">Search</button>
+    </section>
+
+    <!-- Main News Section -->
+    <main id="news">
+
+        <h2>Latest News</h2>
+
+        <div class="list">
+
+            <!-- News 1 -->
+            <div class="item">
+                <img src="https://picsum.photos/400/200?random=1"
+                alt="Technology News">
+
+                <h3>New Technology Trends in 2026</h3>
+
+                <p class="date">December 10, 2026</p>
+
+                <p>
+                    Technology is changing the world.
+                    New innovations are helping people
+                    in education, business and healthcare.
+                </p>
+
+                <button onclick="readMore(this)">Read More</button>
+
+                <p class="extra">
+                    Artificial intelligence and modern
+                    digital tools are becoming important
+                    parts of everyday life.
+                </p>
+            </div>
+
+            <!-- News 2 -->
+            <div class="item">
+                <img src="https://picsum.photos/400/200?random=2"
+                alt="Sports News">
+
+                <h3>International Sports Updates</h3>
+
+                <p class="date">December 11, 2026</p>
+
+                <p>
+                    Sports events are attracting fans
+                    from different countries around
+                    the world.
+                </p>
+
+                <button onclick="readMore(this)">Read More</button>
+
+                <p class="extra">
+                    Teams and athletes continue to
+                    prepare for upcoming international
+                    competitions.
+                </p>
+            </div>
+
+            <!-- News 3 -->
+            <div class="item">
+                <img src="https://picsum.photos/400/200?random=3"
+                alt="Education News">
+
+                <h3>New Developments in Education</h3>
+
+                <p class="date">December 12, 2026</p>
+
+                <p>
+                    Modern education systems are
+                    introducing new learning methods
+                    for students.
+                </p>
+
+                <button onclick="readMore(this)">Read More</button>
+
+                <p class="extra">
+                    Online learning platforms and
+                    digital classrooms provide students
+                    with more learning opportunities.
+                </p>
+            </div>
+
+            <!-- News 4 -->
+            <div class="item">
+                <img src="https://picsum.photos/400/200?random=4"
+                alt="Business News">
+
+                <h3>Business and Economic News</h3>
+
+                <p class="date">December 13, 2026</p>
+
+                <p>
+                    Businesses are adapting to changes
+                    in the global economy.
+                </p>
+
+                <button onclick="readMore(this)">Read More</button>
+
+                <p class="extra">
+                    Digital services and online business
+                    platforms are creating new opportunities
+                    for entrepreneurs.
+                </p>
+            </div>
+
+            <!-- News 5 -->
+            <div class="item">
+                <img src="https://picsum.photos/400/200?random=5"
+                alt="Environment News">
+
+                <h3>Protecting Our Environment</h3>
+
+                <p class="date">December 14, 2026</p>
+
+                <p>
+                    Environmental protection is important
+                    for a sustainable future.
+                </p>
+
+                <button onclick="readMore(this)">Read More</button>
+
+                <p class="extra">
+                    Recycling, planting trees and reducing
+                    pollution can help protect nature.
+                </p>
+            </div>
+
+            <!-- News 6 -->
+            <div class="item">
+                <img src="https://picsum.photos/400/200?random=6"
+                alt="Science News">
+
+                <h3>Latest Science Discoveries</h3>
+
+                <p class="date">December 15, 2026</p>
+
+                <p>
+                    Scientists continue to explore
+                    new ideas and discoveries.
+                </p>
+
+                <button onclick="readMore(this)">Read More</button>
+
+                <p class="extra">
+                    Scientific research helps us understand
+                    the universe and improve human life.
+                </p>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>
+            Daily News Blog is a dummy news website
+            created to share information about technology,
+            sports, education, business and science.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>Contact: dailynews@example.com</p>
+        <p>&copy; 2026 Daily News Blog. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
