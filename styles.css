@@ -1,0 +1,58 @@
+*{
+    margin:auto;
+    max-width: 1200px;
+}
+.head{
+    color: firebrick;
+    font-size: 100 px;
+    text-align: center;
+}
+.nav ul{
+   
+    background-color: black;
+    color: honeydew;
+    text-align: center;
+}
+
+.nav li{
+     display: inline ;
+     padding: 10px;
+    
+}
+.img{
+    height: 150px;
+   background-color: brown;
+   padding: 2px;
+
+}
+.readmore a{
+    background-color: gray;
+    color: white;
+}
+.list{
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+.item{
+    padding: 5px;
+    margin: 1px solid black;
+
+}
+.footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+@media only screen and (max-width: 600px) {
+    .list{
+        grid-template-columns: auto;
+    }
+
+}
+@media only screen and (min-width: 600px) and (max-width: 768px){
+    .list{
+        grid-template-columns: auto auto;
+    }
+
+}
